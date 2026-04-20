@@ -2,7 +2,7 @@
 
 An advanced Retrieval-Augmented Generation (RAG) system combining agentic AI, semantic search, and lexical ranking for intelligent document retrieval and synthesis.
 
-This project extends the foundational RAG concepts from the [Anthropic Academy RAG Course](https://academy.anthropic.com) with production-grade implementations of multiple retrieval strategies and agentic decision-making.
+This project extends the foundational RAG concepts from the [Anthropic Academy RAG Course](https://anthropic.skilljar.com) with production-grade implementations of multiple retrieval strategies and agentic decision-making.
 
 ## Overview
 
@@ -385,7 +385,7 @@ Memory usage: ~500MB for Chroma with 11 sections
 
 ## Related Resources
 
-- [Anthropic Academy RAG Course](https://academy.anthropic.com)
+- [Anthropic Academy RAG Course](https://anthropic.skilljar.com)
 - [Claude API Documentation](https://docs.anthropic.com)
 - [VoyageAI Documentation](https://docs.voyageai.com)
 - [Chroma Vector Database](https://docs.trychroma.com)
